@@ -79,28 +79,15 @@
 
 <!-- [![My Skills](https://skillicons.dev/icons?i=angular,vue,react,electron,lit,nextjs,tailwind,cs,dotnet,java,spring,azure,terraform,docker,kubernetes)](https://skillicons.dev) -->
 
-📊 **Weekly Development Breakdown**
-<!--START_SECTION:waka-->
-
-```txt
-TeX          7 hrs 44 mins         █████████████████████░░░░   83.83 %
-Other        47 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   08.54 %
-Python       17 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.22 %
-CSV          9 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.68 %
-YAML         5 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.03 %
-```
-
-<!--END_SECTION:waka-->
-
 <!--
 [![John's github stats](https://github-readme-stats-johnxu77.vercel.app/api?username=johnxu16&theme=dark)](https://github.com/johnxu77/github-readme-stats)
 -->
 
-📙 **Blog Posts**
+<!-- 📙 **Blog Posts** -->
 <!-- BLOG-POST-LIST:START -->
-- [使用stow管理dotfiles](https://www.jxdev.me/blog/stow)
+<!-- - [使用stow管理dotfiles](https://www.jxdev.me/blog/stow)
 - [vfox你也许值得拥有的开发环境管理器](https://www.jxdev.me/blog/vfox)
 - [github http2 报错](https://www.jxdev.me/blog/github-http2-error)
 - [JDK9反射协议修改](https://www.jxdev.me/blog/jdk9-reflect-policy-changed)
-- [Windows下重置网络](https://www.jxdev.me/blog/net-reset)
+- [Windows下重置网络](https://www.jxdev.me/blog/net-reset) -->
 <!-- BLOG-POST-LIST:END -->
